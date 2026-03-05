@@ -1,0 +1,124 @@
+
+dialog { 
+   opacity: 1; 
+   scale: 1; 
+   transition: opacity 0.4s ease-in, scale 0.4s ease-in, display 0.4s ease-in allow-discrete; 
+}
+
+@starting-style { dialog { 
+   opacity: 0; 
+   scale: 1.1; 
+} }
+
+dialog:not([open]) { 
+   opacity: 0; 
+   scale: 0.8; 
+}
+
+.dialog {
+   position: fixed;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   border: none;
+   color: var(--text-color);
+   text-align: center;
+   background-color: var(--overlay-dialog);
+}
+
+.dialog::backdrop {
+   background-color: var(--overlay);
+}
+
+.dialog__scroll-lock {
+   overflow: hidden;
+}
+
+.dialog__edit-acc {
+   height: 435px;
+   width: 415px;
+}
+
+.dialog__big-img {
+   max-width: 400px;
+   max-height: 512px;
+}
+
+.dialog__add-picture {
+   height: 545px;
+   width: 440px;
+}
+
+.dialog__wrapper {
+   margin: 45px;
+   position: relative;
+}
+
+.dialog__wrapper-edit {
+   width: 325px;
+   max-height: 375px;
+   background-color: var(--accent-bg-color);
+   padding: 30px;
+}
+
+.dialog__wrapper-img {
+   max-width: 310px;
+   max-height: 422px;
+}
+
+.dialog__wrapper-add {
+   max-height: 500px;
+   width: 350px;
+   margin: 45px 45px 0 45px;
+   padding: 15px;
+   background-color: var(--accent-bg-color);
+}
+
+.dialog__cross {
+   background: url(../../images/icons/white-circle-icon.png) center no-repeat;
+   background-size: 100%;
+   top: -40px;
+   right: -20px;
+}
+
+.dialog__cross:hover {
+   transform: scale(1.1) translateX(50%);
+}
+
+.dialog__form-wrapper{
+   display: flex;
+   flex-wrap: wrap;
+   flex-direction: column;
+   align-items: center;
+   gap: 5px;
+}
+
+.dialog__img {
+   width: 310px;
+   height: 422px;
+   object-fit: cover;
+}
+
+.dialog__img-name {
+   color: var(--accent-bg-color);
+   position: absolute;
+   bottom: -25px;
+   left: 0;
+}
+
+@media (max-width: 485px) {
+   .dialog__edit-acc {
+      width: 350px;
+   }
+   .dialog__wrapper-edit {
+      width: 260px;
+      padding: 5px;
+   }
+   .dialog__add-picture {
+      width: 350px;
+   }
+   .dialog__wrapper-add {
+      width: 260px;
+      padding: 5px;
+   }
+}

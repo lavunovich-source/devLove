@@ -1,0 +1,56 @@
+.homework {
+   padding-bottom: 50px;
+   background-color: var(--catalog-link-hover-active);
+}
+
+.homework__inner {
+   display: flex;
+   flex-direction: column;
+   align-items: flex-start;
+   gap: 30px;
+}
+
+.homework__title {
+   margin-block: 30px;
+   margin-inline: auto;
+   text-align: center;
+}
+
+.homework__content {
+   width: 100%;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+
+.homework__acc {
+   display: flex;
+   align-items: center;
+   gap: 30px;
+}
+
+.homework__acc-img img {
+   border-radius: 50%;
+}
+
+.homework__acc-info {
+   display: flex;
+   flex-direction: column;
+}
+.homework__text {
+   margin-bottom: 10px;
+}
+
+@media (max-width: 500px) {
+   .homework__content {
+      flex-direction: column;
+      gap: 50px;
+   }
+}
+
+
+
+
+
+
+

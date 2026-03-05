@@ -1,0 +1,8 @@
+.cross {
+   cursor: pointer;
+   height: 40px;
+   width: 40px;
+   position: absolute;
+   transform: translateX(50%);
+   transition: 0.3s;
+}
